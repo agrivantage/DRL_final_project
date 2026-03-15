@@ -1,0 +1,9 @@
+gymnasium
+joblib
+matplotlib
+numpy
+pandas
+scikit-learn
+stable-baselines3
+tqdm
+xgboost

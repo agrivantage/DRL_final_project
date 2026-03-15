@@ -1,0 +1,55 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter and editor metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Training outputs and local experiment artifacts
+logs/
+ppo_tensorboard/
+training_result/
+training_runs/
+training_runs_dqn/
+tensorboard/
+
+# Generated results and ad hoc exports
+baseline_simulation_5days_with_predictions.csv
+dqn_simulation_5days_with_predictions.csv
+ppo_simulation_5days_with_predictions.csv
+simulation_results_hourly.csv
+simulation_results_minutes.csv
+reward_curve.png
+energy_use.png
+milk_performance.png
+stand_ratio.png
+螢幕擷取畫面*.png
+*.log
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
